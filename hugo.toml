@@ -1,5 +1,5 @@
 baseURL = "/"
-title = "por absurdo"
+title = "zero"
 theme = "PaperMod"
 locale = "pt-BR"
 relativeURLs = true
@@ -21,8 +21,8 @@ copyright = "© 2026 · Texto sob [CC BY-SA 4.0](https://creativecommons.org/lic
   TocOpen = false
 
   [params.homeInfoParams]
-    Title = "por absurdo"
-    Content = "Aqui escrevo sobre engenharia, tecnologia, matemática, Linux e justiça social, levando as ideias até onde elas se sustentam, ou não."
+    Title = "zero"
+    Content = "Aqui escrevo sobre engenharia, tecnologia, matemática, Linux e justiça social."
 
   [params.footer]
     text = "A dúvida é um dos nomes da inteligência."
