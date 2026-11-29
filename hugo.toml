@@ -1,5 +1,5 @@
 baseURL = "/"
-title = "Por absurdo"
+title = "por absurdo"
 theme = "PaperMod"
 locale = "pt-BR"
 relativeURLs = true
@@ -10,7 +10,7 @@ copyright = "© 2026 · Texto sob [CC BY-SA 4.0](https://creativecommons.org/lic
   pagerSize = 10
 
 [params]
-  description = "Ensaios, provas e alucinações"
+  description = "Ensaios, provas e experiências"
   author = "lean-try"
   defaultTheme = "auto"
   ShowReadingTime = true
@@ -21,11 +21,11 @@ copyright = "© 2026 · Texto sob [CC BY-SA 4.0](https://creativecommons.org/lic
   TocOpen = false
 
   [params.homeInfoParams]
-    Title = "Por absurdo"
-    Content = "A dúvida é um dos nomes da inteligência. Aqui escrevo sobre engenharia, tecnologia, matemática, Linux e justiça social, levando as ideias até onde elas se sustentam, ou não."
+    Title = "por absurdo"
+    Content = "Aqui escrevo sobre engenharia, tecnologia, matemática, Linux e justiça social, levando as ideias até onde elas se sustentam, ou não."
 
   [params.footer]
-    text = "Escrito e hospedado em um homelab próprio."
+    text = "A dúvida é um dos nomes da inteligência."
 
 [menu]
   [[menu.main]]
