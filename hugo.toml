@@ -1,0 +1,10 @@
+baseURL = "/"
+locale = "pt-br"
+title = "Meu Blog"
+theme = "PaperMod"
+relativeURLs = true
+canonifyURLs = false
+
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = true
